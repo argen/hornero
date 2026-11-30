@@ -1,6 +1,6 @@
 ---
 name: finance-based-pricing-advisor
-description: Use when a PM needs to set or change pricing using finance levers — cost-plus, value-based, willingness-to-pay, margin floors, packaging — not just "what competitors charge"
+description: Use when a PM needs to set or change pricing using finance levers (cost-plus, value-based, willingness-to-pay, margin floors, packaging), not just "what competitors charge". For a price book, discount ladder or penetration rules across deals use pricing-strategy.
 role: product-manager
 intent: |
   Guides a PM through the five core pricing methods (cost-plus, value-based,
