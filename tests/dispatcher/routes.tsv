@@ -45,6 +45,9 @@ Track new evidence on the activation hypothesis	hypothesis-track	cross-role	evid
 Update Maya's stakeholder entry after today's 1:1	stakeholder-update	cross-role	stakeholder update intent
 Update Acme account health signals	customer-update	cross-role	B2B account update intent
 
+Write us a price book and discount policy so sales can quote without the founder	pricing-strategy	cross-role	price book and discount policy intent
+Procurement sent our contract back with redlines, prep me for the negotiation	contract-negotiation	cross-role	contract negotiation prep intent
+
 # ── Multi-match cases (should escalate, not silently pick one) ───────────────
 # These are intentionally ambiguous — they match multiple skills.
 # The dispatcher should ask for clarification rather than guess.
