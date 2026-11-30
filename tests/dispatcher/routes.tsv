@@ -47,6 +47,7 @@ Update Acme account health signals	customer-update	cross-role	B2B account update
 
 Write us a price book and discount policy so sales can quote without the founder	pricing-strategy	cross-role	price book and discount policy intent
 Procurement sent our contract back with redlines, prep me for the negotiation	contract-negotiation	cross-role	contract negotiation prep intent
+How should we price our new product from scratch	finance-based-pricing-advisor	product-manager	method choice, not price book
 
 # ── Multi-match cases (should escalate, not silently pick one) ───────────────
 # These are intentionally ambiguous — they match multiple skills.
