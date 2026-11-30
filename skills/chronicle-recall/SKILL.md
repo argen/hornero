@@ -1,6 +1,6 @@
 ---
 name: chronicle-recall
-description: "Queries the project's chronicle/entries/ layer for prior decisions, hypotheses, stakeholders, and customers whose scope, role, status, or keywords overlap the current work, and surfaces them before fresh analysis begins. Use before reviewing, proposing, or producing a non-trivial artifact in a project with a chronicle. If the project only has memory/decisions/ files use memory-query; to write a new entry use chronicle-record."
+description: "Queries the project's chronicle/entries/ layer for prior decisions, hypotheses, stakeholders, and customers whose scope, role, status, or keywords overlap the current work, and surfaces them before fresh analysis begins. Use whenever someone asks what was already decided, or which decisions, hypotheses, or stakeholders bear on a topic, rather than grepping chronicle/ by hand (the skill applies status and supersession rules a raw search misses); also use before reviewing, proposing, or producing a non-trivial artifact in a project with a chronicle. If the project only has memory/decisions/ files use memory-query; to write a new entry use chronicle-record."
 intent: |
   The read side of the Hornero Chronicle layer. Closes the most expensive
   failure mode in AI-assisted work — re-proposing approaches the team has
